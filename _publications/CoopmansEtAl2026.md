@@ -3,7 +3,7 @@ title: "Language modulates the human preference for hierarchy: Evidence from Man
 collection: publications
 category: manuscripts
 #permalink: /publication/2009-10-01-paper-title-number-1
-date: 2026-10-01
+date: 2026-12-31
 #venue: 'The Linguistic Review'
 #slidesurl: 'http://academicpages.github.io/files/slides1.pdf'
 #paperurl: '/files/CoopmansMartin2026b.pdf'
